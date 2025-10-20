@@ -1,13 +1,25 @@
 .scroll-reveal {
   margin: 20px 0;
+  width: 100%;
+  text-align: center;
 }
 
 .scroll-reveal-text {
+  display: inline;                       
   font-size: clamp(1.6rem, 4vw, 3rem);
-  line-height: 1.5;
+  line-height: 1.45;
   font-weight: 600;
 }
 
+z
 .word {
   display: inline-block;
+  white-space: pre;                         
+  will-change: opacity, filter, transform;
+}
+
+
+.sentence {
+  display: inline;                         
+  white-space: normal;
 }

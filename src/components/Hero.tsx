@@ -4,8 +4,8 @@ import ScrollReveal from "./ScrollReveal";
 
 const Hero = () => {
   return (
-    <main className="bg-black text-white relative overflow-hidden">
-      
+
+    <main className="bg-black text-white relative">
       <Plasma
         color="#ffffff"
         speed={0.6}
@@ -18,7 +18,6 @@ const Hero = () => {
       <div className="fixed inset-0 bg-black/40 z-10 pointer-events-none" />
 
       <section className="relative flex flex-col items-center justify-center h-screen text-center px-6 z-20">
-        
         <BlurText
           text="Hola, soy Aixa,"
           delay={150}
@@ -48,15 +47,8 @@ const Hero = () => {
       </section>
 
       <section className="relative w-full bg-black flex items-center justify-center px-6 py-32 z-20">
-        <ScrollReveal
-          baseOpacity={0}
-          enableBlur={true}
-          baseRotation={5}
-          blurStrength={10}
-        >
-          When does a man die? When he is hit by a bullet? No! When he suffers a
-          disease? No! When he ate a soup made out of a poisonous mushroom? No!
-          A man dies when he is forgotten!
+        <ScrollReveal baseOpacity={0} enableBlur blurStrength={10} yOffset={16}>
+Soy Aixa, diseñadora UI/UX y desarrolladora web; creo páginas y aplicaciones con identidad visual clara y foco en usabilidad, performance y accesibilidad. Me especializo en diseño gráfico e interfaces y llevo el proceso de punta a punta, de la investigación y los prototipos al código en producción, para transformar ideas en experiencias digitales simples, hermosas y consistentes.
         </ScrollReveal>
       </section>
     </main>
